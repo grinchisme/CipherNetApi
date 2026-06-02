@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+psycopg[binary]
+psycopg2-binary
+passlib[argon2]
+python-jose
+alembic
+pydantic-settings
+argon2-cffi
+python-multipart

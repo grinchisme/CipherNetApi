@@ -1,0 +1,27 @@
+[project]
+name = "ciphernet-backend"
+version = "0.1.0"
+description = "Production-ready MVP backend for CipherNet messaging application"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.16.0,<2.0.0",
+    "asyncpg>=0.30.0,<1.0.0",
+    "bcrypt>=4.1.0,<5.0.0",
+    "fastapi>=0.115.0,<1.0.0",
+    "greenlet>=3.1.0,<4.0.0",
+    "passlib[bcrypt]>=1.7.4,<2.0.0",
+    "pydantic-settings>=2.8.0,<3.0.0",
+    "psycopg[binary]>=3.2.0,<4.0.0",
+    "python-jose[cryptography]>=3.3.0,<4.0.0",
+    "python-multipart>=0.0.9,<1.0.0",
+    "sqlalchemy>=2.0.38,<3.0.0",
+    "uvicorn[standard]>=0.34.0,<1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
